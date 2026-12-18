@@ -31,13 +31,13 @@ The lab consists of the following components:
 5. Wazuh Dashboard: Provides a centralized interface
    for monitoring, visualizing, and investigating alerts.
    
-   <img width="482" height="1352" alt="image" src="https://github.com/user-attachments/assets/ca627790-9d29-490b-843f-f2b0ed6abb44" />
+   <img width="482" height="1000" alt="image" src="https://github.com/user-attachments/assets/ca627790-9d29-490b-843f-f2b0ed6abb44" />
 
 ## Installation and configuration
 1. Firstly installed Ubuntu Server 26.04 in my host OS and deployed the ISO image file in Virtual Machine Manager and after some steps completed the deployment of the server
 along with OpenSSH Server to use the server from host itself.
 2. Next Installed Wazuh in ubuntu server and logged in the browser using the credentials got after installing Wazuh.
-<img width="1888" height="693" alt="Screenshot_20261215_155744" src="https://github.com/user-attachments/assets/cf3e7704-59c7-43b9-b820-0be5eb1e2e18" />
+<img width="1700" height="600" alt="Screenshot_20261215_155744" src="https://github.com/user-attachments/assets/cf3e7704-59c7-43b9-b820-0be5eb1e2e18" />
 <img width="1335" height="819" alt="Screenshot_20261215_162602" src="https://github.com/user-attachments/assets/6ad36973-624e-47dd-81b1-6a0e5c77c832" />
 
 3. Configured the ossec.conf file in /var/ossec/etc so that all events are archieved receieved by the wazuh manager. The logall and logall_json were changed from no to yes because
