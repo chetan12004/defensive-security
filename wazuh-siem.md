@@ -38,7 +38,7 @@ The lab consists of the following components:
 along with OpenSSH Server to use the server from host itself.
 2. Next Installed Wazuh in ubuntu server and logged in the browser using the credentials got after installing Wazuh.
 <img width="1700" height="600" alt="Screenshot_20261215_155744" src="https://github.com/user-attachments/assets/cf3e7704-59c7-43b9-b820-0be5eb1e2e18" />
-<img width="1335" height="819" alt="Screenshot_20261215_162602" src="https://github.com/user-attachments/assets/6ad36973-624e-47dd-81b1-6a0e5c77c832" />
+<img width="1200" height="700" alt="Screenshot_20261215_162602" src="https://github.com/user-attachments/assets/6ad36973-624e-47dd-81b1-6a0e5c77c832" />
 
 3. Configured the ossec.conf file in /var/ossec/etc so that all events are archieved receieved by the wazuh manager. The logall and logall_json were changed from no to yes because
 **enabling them can help with troubleshooting or sending unalerted events to an archive**, but it can use substantially more disk space. And logall_json will write all data in JSON format.
