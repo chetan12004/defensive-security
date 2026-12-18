@@ -42,15 +42,15 @@ along with OpenSSH Server to use the server from host itself.
 
 3. Configured the ossec.conf file in /var/ossec/etc so that all events are archieved receieved by the wazuh manager. The logall and logall_json were changed from no to yes because
 **enabling them can help with troubleshooting or sending unalerted events to an archive**, but it can use substantially more disk space. And logall_json will write all data in JSON format.
-<img width="1257" height="575" alt="Screenshot_20261215_163405" src="https://github.com/user-attachments/assets/386453d7-2c58-4253-ba9a-09d6d3301b2d" />
-<img width="1142" height="563" alt="Screenshot_20261215_163559" src="https://github.com/user-attachments/assets/415ae056-8ea7-4e81-9b4f-29df42c4ddd4" />
+<img width="1000" height="500" alt="Screenshot_20261215_163405" src="https://github.com/user-attachments/assets/386453d7-2c58-4253-ba9a-09d6d3301b2d" />
+<img width="1000" height="500" alt="Screenshot_20261215_163559" src="https://github.com/user-attachments/assets/415ae056-8ea7-4e81-9b4f-29df42c4ddd4" />
 
 And restarted the wazuh manager service.
 <img width="1129" height="49" alt="Screenshot_20261215_163926" src="https://github.com/user-attachments/assets/8fce7457-fd7d-4108-b0fb-e0c99fa2c4af" />
 
 And also configured the filebeat.yml file and changed the archieves enabled from false to true.
 <img width="1200" height="357" alt="Screenshot_20261215_164127" src="https://github.com/user-attachments/assets/11b32ed8-66bf-4c2f-85b6-02deed4dc457" />
-<img width="598" height="273" alt="Screenshot_20261215_164219" src="https://github.com/user-attachments/assets/f86731e7-fdbb-4939-9087-441d8b654d8b" />
+<img width="500" height="200" alt="Screenshot_20261215_164219" src="https://github.com/user-attachments/assets/f86731e7-fdbb-4939-9087-441d8b654d8b" />
 
 4. And navigated to Wazuh SIEM Dashboard Management, and clicked **create index pattern** and searched wazuh-archieves and found "wazuh-archieve-4.x.....".
 Clicked next step and in time field selected **timestamp** and created the index pattern.
